@@ -32,3 +32,8 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# SQLite reference and Cloud build artifacts
+/reference/sqlite/
+/.build/
+/.cache/

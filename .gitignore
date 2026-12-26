@@ -33,7 +33,7 @@ go.work.sum
 # .idea/
 # .vscode/
 
-# SQLite reference and Cloud build artifacts
-/reference/sqlite/
+# macOS and local build artifacts
 /.build/
+.DS_Store
 /.cache/

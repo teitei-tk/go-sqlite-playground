@@ -1,10 +1,8 @@
-# SQLite → Pure Go | Codex Cloud
+# SQLite → Pure Go（macOS / Apple Silicon）
 
-1. このフォルダの中身を移植先の GitHub リポジトリのルートに入れる。SQLite 本体は別に扱う。
-2. [環境の準備](CLOUD.md) に従って移植先を選び、[環境準備用の指示](prompts/setup.txt) を環境設定で使う。環境を保存・公開してタスクから選択できるようにする。
-3. [Goal 1](prompts/goal-1.txt) を送る。固定版、除外理由、負例の検出、検証結果をレビューし、成果を次に使うブランチへ反映する。
-4. その変更を含むブランチと同じ環境を選び、[Goal 2](prompts/goal-2.txt) を送る。並行起動しない。中断したら直近の成果を反映したブランチで同じ指示を使う。
+1. Codex でこの README と AGENTS.md がある go-sqlite-playground フォルダをローカルプロジェクトとして開く。既存の SQLite ソース内には展開しない。
+2. [Goal 1](prompts/goal-1.txt) を /goal から全文送る。環境確認は自動。単独で確認する場合は sh scripts/check-mac.sh を実行する。初回は公式ミラーの取得にネット接続が必要。GitHub への Push は不要。
+3. 固定版、除外理由、負例の検出結果と SCOPE.md の FROZEN を確認する。変更が必要なら Goal 1 で再確定する。
+4. 同じフォルダで [Goal 2](prompts/goal-2.txt) を送る。別のスレッドでも同じファイルを使う。両方を同時に実行しない。
 
-タスク欄用は通常文。入力画面で /goal が利用できる場合のみ、代わりに prompts/goal-1-slash.txt と prompts/goal-2-slash.txt を使う。二重投入しない。通常文だけで無期限の自動継続は保証されない。
-
-初期配布物は規約・テンプレート・指示文のみ。Makefile と検証基盤は Goal 1、Go エンジンは Goal 2 で作る。
+中断したら PROGRESS.md と差分を確認し、同じゴールを再開する。再投入する場合も固定版と進捗を保持する。SQLite 本体、Makefile、移植コードは初期配布物に含まない。

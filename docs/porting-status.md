@@ -4,11 +4,11 @@ Goal 1 未着手。作業の再開点は [PROGRESS.md](../PROGRESS.md)、対象�
 
 ## 参照版
 
-Cloud の比較基準は未確定。Goal 1 で `reference.lock` に正式版を固定し、[ビルド記録](build-profile.md)に再現手順を残す。
+macOS arm64 の比較基準は未確定。Goal 1 で `reference.lock` に正式版を固定し、[ビルド記録](build-profile.md)に再現手順を残す。
 
 ### 事前調査の履歴
 
-以下はローカルの `../../sqlite/sqlite` で対応表の候補を調査した際の記録。Cloud の版選定や検証には使用しない。
+以下はローカルの `../../sqlite/sqlite` で対応表の候補を調査した際の記録。Goal 1 の版選定や検証には使用しない。
 
 - Git ミラーの[調査コミット](https://github.com/sqlite/sqlite/tree/5ee6da8cd98421bcd16551a319184ebc12ee84e3) は `5ee6da8cd98421bcd16551a319184ebc12ee84e3`。
 - `VERSION` は `3.56.0`、`manifest.uuid` は `b56f868b82d0fca545f131d184191585530cc3462623f63c1d577848df2f1106`。
